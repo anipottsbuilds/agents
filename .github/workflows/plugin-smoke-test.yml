@@ -13,8 +13,6 @@ on:
       - "plugins/**"
       - "bun.lock"
       - ".github/workflows/plugin-smoke-test.yml"
-  schedule:
-    - cron: "23 7 * * 1"
   workflow_dispatch:
 
 permissions:

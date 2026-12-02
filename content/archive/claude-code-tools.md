@@ -1,8 +1,8 @@
 ---
 title: archived claude code tools
-description: the older plugins and hooks that remain available during their promised compatibility window.
+description: historical plugins and hooks preserved after their compatibility window ended.
 products: [cc, lore, time]
-updatedAt: "2026-08-22T19:55:02-04:00"
+updatedAt: "2026-12-02T15:48:47-05:00"
 status: archive
 evidence: [official-source, open-question]
 sources: [anthropic-features-overview]
@@ -13,10 +13,11 @@ navigation:
   order: 90
 ---
 
-these tools predate the current handbook. they remain available through
-november 5, 2026 so existing installations have time to move.
+these tools predate the current handbook. their promised compatibility
+window ended on november 5, 2026. historical source and installation references
+remain available; ongoing compatibility with new runtime releases is not promised.
 
-## install paths that still work
+## historical installation paths
 
 ```text
 /plugin marketplace add anipotts/claude-code-tips
@@ -25,13 +26,14 @@ november 5, 2026 so existing installations have time to move.
 /plugin install time@anipotts
 ```
 
-the standalone hooks under `hooks/` remain in place during the same window.
+the standalone hooks under `hooks/` are also preserved as historical source.
 
 ## what happens next
 
-the archive receives compatibility and security fixes only. on november 5,
-2026, the final state will be preserved in the signed tag
-`legacy-tools-final-2026-11-05` and removed from the default branch.
+the compatibility commitment has ended. the default branch retains the source
+and the `legacy-tools-final-2026-11-05` tag name remains a historical reference.
+archived plugins have no recurring test schedule. relevant source changes and
+manual workflow dispatches can still run their checks.
 
 the current replacements are native agent instructions, skills, hooks, git
 history, and the guides on this site.
