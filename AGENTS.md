@@ -1,6 +1,6 @@
 # coding agent tips
 
-this repository is a personal, source backed handbook for people learning to use agents for everyday work and building things. basic coding is a prerequisite only for coding exercises. codex and claude code are coequal primary guides. archived claude code plugins remain available only for the compatibility window documented in `content/archive/claude-code-tools.md`.
+this repository is a personal, source backed handbook for people learning to use agents for everyday work and building things. basic coding is a prerequisite only for coding exercises. codex and claude code are coequal primary guides. archived claude code plugins remain available as historical source. the compatibility window documented in `content/archive/claude-code-tools.md` ended on november 5, 2026.
 
 ## public standard
 
@@ -15,7 +15,7 @@ this repository is a personal, source backed handbook for people learning to use
 - do not use mid-dot dividers in public copy or interface labels.
 - never use litotes or negative comparison frames in public copy. state the intended claim directly.
 - repeat context only when it changes understanding or supports a deliberate editorial rhythm. remove labels that restate the title, route, or surrounding section.
-- preserve compatibility paths through 2026-11-05. archive changes are limited to security, data loss, and installation blockers.
+- preserve historical archive paths and installation references. the compatibility window ended on 2026-11-05; ongoing compatibility with new runtime releases is not promised.
 
 ## canonical ownership
 
@@ -49,7 +49,7 @@ fixed ports. Setup and preview commands are safe to repeat.
 
 ## verification
 
-run the source, Astro, generated route, Markdown, and shell checks before publishing a broad change. run `bun test plugins/cc/tests` and `pytest plugins/lore/tests` when archive files or shared runtime dependencies change, and during the scheduled full verification.
+run the source, Astro, generated route, Markdown, and shell checks before publishing a broad change. run `bun test plugins/cc/tests` and `pytest plugins/lore/tests` when archive files or shared runtime dependencies change. full archive verification is available on demand; there is no recurring archive test schedule.
 
 - protected pull requests must use a committer identity GitHub recognizes. local cryptographic verification is supporting evidence; GitHub's `verified=true` result is the merge gate.
 - use `--body-file` for GitHub pull request or release text that contains Markdown code spans or shell syntax. never pass that content through an inline shell argument.
