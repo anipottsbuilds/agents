@@ -2,7 +2,7 @@
 title: archived claude code tools
 description: historical plugins and hooks preserved after their compatibility window ended.
 products: [cc, lore, time]
-updatedAt: "2026-12-02T16:00:00-05:00"
+updatedAt: "2026-12-02T15:48:47-05:00"
 status: archive
 evidence: [official-source, open-question]
 sources: [anthropic-features-overview]
