@@ -20,14 +20,17 @@ tools land here once they've proven themselves in my own projects.
 - [handoff](skills/handoff/SKILL.md): save a short brief so another agent or a
   fresh session can pick up your work, plus a ready to paste kickoff prompt.
   works in claude code, codex and other agents.
+- [thread-naming](skills/thread-naming/SKILL.md): rename agent chats by the work
+  they deliver, so you can find them again. renames natively in codex and claude
+  code, and proposes a title anywhere else.
 
-each tool is one folder with a `SKILL.md`. copy it into your agent's skills
+each tool is one folder with a `SKILL.md`. copy them into your agent's skills
 folder:
 
 ```bash
 git clone https://github.com/anipottsbuilds/agents
-cp -R agents/skills/handoff ~/.claude/skills/   # claude code
-cp -R agents/skills/handoff ~/.agents/skills/   # codex
+cp -R agents/skills/* ~/.claude/skills/   # claude code
+cp -R agents/skills/* ~/.agents/skills/   # codex
 ```
 
 built by [ani potts](https://anipotts.com). MIT license.
