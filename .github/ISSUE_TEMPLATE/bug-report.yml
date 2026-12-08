@@ -1,25 +1,18 @@
-name: correction
-description: report a factual error or broken guide path
+name: bug
+description: report a problem with one of the tools
 labels: [bug]
 body:
   - type: input
-    id: component
+    id: tool
     attributes:
-      label: affected page or component
-      placeholder: content/guides/codex.md
+      label: which tool?
+      placeholder: handoff
     validations:
       required: true
   - type: textarea
     id: observed
     attributes:
-      label: observed behavior
-      description: include the product version, surface, and exact error or incorrect claim
-    validations:
-      required: true
-  - type: textarea
-    id: evidence
-    attributes:
-      label: supporting evidence
-      description: link an official source or provide a minimal reproduction
+      label: what happened
+      description: include the agent and version you used, what you ran, and the exact error
     validations:
       required: true

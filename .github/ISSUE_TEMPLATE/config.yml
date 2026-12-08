@@ -1,11 +1,5 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
-  - name: codex documentation
-    url: https://developers.openai.com/codex/codex-manual.md
-    about: check the current codex manual
-  - name: claude code documentation
-    url: https://code.claude.com/docs/en
-    about: check the current claude code documentation
   - name: security report
-    url: https://github.com/anipotts/coding-agent-tips/security/advisories/new
+    url: https://github.com/anipottsbuilds/agents/security/advisories/new
     about: report a vulnerability privately
