@@ -1,7 +1,0 @@
-@layer starlight.base, starlight.reset, starlight.core, starlight.content, starlight.components, starlight.utils, site.tokens, site.typography, site.shell, site.publication, site.navigation, site.overrides;
-
-@import './tokens.css' layer(site.tokens);
-@import './typography.css' layer(site.typography);
-@import './shell.css' layer(site.shell);
-@import './publication.css' layer(site.publication);
-@import './guide-navigation.css' layer(site.navigation);
