@@ -1,7 +1,9 @@
 # agents
 
-this repository holds sharp agent tools for keeping track of lots of agent
-sessions at once, plus the short principles in `README.md`.
+a practical guide to working with coding agents without losing your mind: what
+they're good at now, what's changing, and the patterns worth keeping. the guide
+is about the landscape, not about Ani; tools are examples of the patterns, not
+proof of his credibility.
 
 - a tool graduates here only after it has proven itself in Ani's own projects.
   it must work without his private files or machines, do one job stated in one

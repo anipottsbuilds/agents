@@ -1,9 +1,7 @@
 # agents
 
-a casual guide to working with agents.
-
-sharp tools for keeping track of lots of agent sessions at once, and a few
-principles for staying sane while you do it.
+a practical guide to working with coding agents without losing your mind: what
+they're good at now, what's changing, and the patterns worth keeping.
 
 ## principles
 
@@ -15,7 +13,7 @@ principles for staying sane while you do it.
 
 ## tools
 
-tools land here once they've proven themselves in my own projects.
+small tools that put these patterns to work.
 
 - [handoff](skills/handoff/SKILL.md): save a short brief so another agent or a
   fresh session can pick up your work, plus a ready to paste kickoff prompt.
