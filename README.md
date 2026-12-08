@@ -26,6 +26,9 @@ tools land here once they've proven themselves in my own projects.
 - [smart-plugs](skills/smart-plugs/SKILL.md): let an agent switch anything that
   plugs into an outlet, like a lamp or a fan, through a local wemo plug. no
   cloud account, and it checks the plug's identity before every switch.
+- [watch-game](skills/watch-game/SKILL.md): ask for a game and the agent finds
+  where it's officially on, checks blackouts, and opens it on a service you
+  already have.
 
 each tool is one folder with a `SKILL.md`. copy them into your agent's skills
 folder:
