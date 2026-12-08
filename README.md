@@ -17,4 +17,17 @@ principles for staying sane while you do it.
 
 tools land here once they've proven themselves in my own projects.
 
+- [handoff](skills/handoff/SKILL.md): save a short brief so another agent or a
+  fresh session can pick up your work, plus a ready to paste kickoff prompt.
+  works in claude code, codex and other agents.
+
+each tool is one folder with a `SKILL.md`. copy it into your agent's skills
+folder:
+
+```bash
+git clone https://github.com/anipottsbuilds/agents
+cp -R agents/skills/handoff ~/.claude/skills/   # claude code
+cp -R agents/skills/handoff ~/.agents/skills/   # codex
+```
+
 built by [ani potts](https://anipotts.com). MIT license.
