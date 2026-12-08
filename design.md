@@ -49,7 +49,6 @@ One concern has one authoritative owner.
 | homepage prose | `content/home.md` |
 | shared handbook prose | `content/handbook/*.md` |
 | provider overview and chapter prose | `content/guides/<product>*.md` |
-| frozen compatibility prose | `content/archive/*.md` |
 | source metadata, current versions, and evidence definitions | `editorial/sources.json` |
 | planned handbook structure | `editorial/handbook-blueprints.json` |
 | page-level editorial review state | `editorial/review-ledger.md` |
@@ -145,8 +144,6 @@ Do not add a permanent right table of contents or a second intermediate navigati
 
 Shared pages use the same publication shell without pretending to belong to a provider. Chronology, comparisons, and methods may use timelines, tables, or aligned evidence rows when those structures improve retrieval.
 
-Archived Claude Code tools belong to the Claude Code navigation group, including
-the compact header picker. The archive URL and compatibility text remain stable.
 Navigation scope comes from each page's canonical frontmatter.
 
 The header owns guide selection on every page. Wide screens show four text
@@ -606,8 +603,6 @@ bun run test:dev-search
 bun run test:a11y
 bun run check:performance
 ```
-
-Run `bun test plugins/cc/tests` and `pytest plugins/lore/tests` when archive or shared runtime surfaces change, and during scheduled full verification.
 
 At minimum, visually inspect:
 

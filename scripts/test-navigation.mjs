@@ -349,11 +349,7 @@ try {
   const codeCopy = page.locator('[data-code-copy]').first();
   for (const width of [375, 1440]) {
     await page.setViewportSize({ width, height: 900 });
-    await page.goto(`${origin}/archive/claude-code-tools/`, { waitUntil: 'networkidle' });
-    expect((await page.locator('.header-guides-compact .guide-picker-trigger').textContent()).trim() === 'claude code', 'archive must activate Claude Code in the guide picker');
-    expect(await page.locator('.publication-sidebar .chapter-menu [aria-current="page"]').getAttribute('href') === '/archive/claude-code-tools/', 'archive must remain reachable and active in the Claude Code chapter list');
-    const archiveGroup = page.locator('.header-guides-compact .guide-page-options [data-slot="dropdown-group"]').filter({ has: page.locator('a[href="/archive/claude-code-tools/"]') });
-    expect((await archiveGroup.locator('[data-slot="dropdown-label"]').textContent())?.trim() === 'claude code', 'mobile archive entry must be grouped under Claude Code');
+    await page.goto(`${origin}/guides/claude-code/configuration/`, { waitUntil: 'networkidle' });
     await page.mouse.move(0, 0);
     await codeCopy.hover();
     const tooltip = page.locator('.code-copy-tooltip:not([hidden])');
@@ -369,7 +365,7 @@ try {
     expect(tooltipGeometry.height <= tooltipGeometry.lineHeight + tooltipGeometry.padding + 1, 'copy tooltip must remain one line');
     expect(tooltipGeometry.top >= tooltipGeometry.frameTop && tooltipGeometry.left >= 0 && tooltipGeometry.right <= width, 'copy tooltip must stay beside the button inside the code frame');
     await codeCopy.click();
-    await page.waitForFunction(() => navigator.clipboard.readText().then((text) => text.includes('claude-code')));
+    await page.waitForFunction(() => navigator.clipboard.readText().then((text) => text.includes('AGENTS.md')));
     const copiedToast = page.locator('[data-slot="toast"]').filter({ hasText: 'code copied' });
     await copiedToast.waitFor({ state: 'visible' });
     expect(await copiedToast.locator('[data-slot="toast-action"]').isHidden(), 'copy confirmation must not show an unused Action button');

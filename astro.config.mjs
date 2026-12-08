@@ -15,6 +15,8 @@ const socialImage = new URL(site.socialImage, site.url).href;
 const redirects = {
   ...contentRedirects(),
   '/changes/': site.releaseHistory,
+  '/archive/': '/',
+  '/archive/claude-code-tools/': '/guides/claude-code/extensions/',
 };
 const redirectedPaths = new Set(Object.keys(redirects));
 
