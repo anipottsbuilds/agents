@@ -29,7 +29,7 @@ const common = {
 };
 
 const docs = defineCollection({
-  loader: glob({ base: './content', pattern: ['guides/**/*.md', 'handbook/**/*.md', 'archive/**/*.md'] }),
+  loader: glob({ base: './content', pattern: ['guides/**/*.md', 'handbook/**/*.md'] }),
   schema: docsSchema({ extend: z.object(common) }),
 });
 

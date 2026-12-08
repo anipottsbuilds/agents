@@ -30,7 +30,6 @@ export const site = {
     guides: 'guides',
     chapters: 'chapters',
     contents: 'contents',
-    archive: 'archive',
     lastUpdated: 'last updated',
     releases: 'releases',
     by: 'by',

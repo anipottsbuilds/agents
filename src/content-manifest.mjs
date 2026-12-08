@@ -30,7 +30,7 @@ function markdownFiles(directory) {
 }
 
 function handbookFiles(rootDirectory = root) {
-  return ['handbook', 'guides', 'archive'].flatMap((directory) => markdownFiles(resolve(rootDirectory, 'content', directory)));
+  return ['handbook', 'guides'].flatMap((directory) => markdownFiles(resolve(rootDirectory, 'content', directory)));
 }
 
 export function canonicalContentFiles(rootDirectory = root, { includeDrafts = false } = {}) {
@@ -39,7 +39,7 @@ export function canonicalContentFiles(rootDirectory = root, { includeDrafts = fa
     ...handbookFiles(rootDirectory).filter((file) => includeDrafts || !isDraft(file)).map((file) => ({
       route: routeForFile(file, rootDirectory),
       file,
-      kind: relative(resolve(rootDirectory, 'content'), file).startsWith('archive/') ? 'archive' : 'guide',
+      kind: 'guide',
     })),
   ];
 }

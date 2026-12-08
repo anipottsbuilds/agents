@@ -34,7 +34,6 @@ const sharedGuides = (await getHomepagePages()).filter((guide) => guide.data.nav
       <AuthorAttribution />
     </div>
     <nav aria-label="footer">
-      <a href="/archive/">{site.interfaceCopy.archive}</a>
       <a href={site.releaseHistory}>{site.interfaceCopy.releases}</a>
       <a class="footer-github" href={site.repository} aria-label={site.interfaceCopy.github}><BrandGithub aria-hidden="true" /></a>
     </nav>

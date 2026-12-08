@@ -50,10 +50,6 @@ the infrastructure opening and six sections also have exact acceptance records.
 The deeper backup outline is accepted; its body copy remains under review.
 Ani authorized organized publication of the shared pages on October 12.
 Publication authority does not extend exact wording acceptance to newly added prose.
-The archived plugin compatibility window ended on November 5, 2026. Historical
-source and installation references remain available. Ongoing compatibility with
-new runtime releases is not promised. Archive checks run for relevant changes
-or on demand.
 
 ## project layout
 

@@ -51,7 +51,6 @@ export async function verifyGuidePickers({ browser, origin }) {
           const bounds = await menu.boundingBox();
           assert.ok(bounds.x >= 0 && bounds.x + bounds.width <= width, `${width}px guide menu stays within viewport`);
           if (!wide || index === 0) assert.equal(await menu.locator('a[href="/handbook/operating-agents/"]').count(), 1);
-          if (!wide || index === 2) assert.equal(await menu.locator('[aria-label="claude code"] a[href="/archive/claude-code-tools/"]').count(), 1);
           await page.keyboard.press('Escape');
           await menu.waitFor({ state: 'hidden' });
           assert.ok(await trigger.evaluate((el) => el === document.activeElement), 'guide picker restores focus');
@@ -78,7 +77,7 @@ export async function verifyGuidePickers({ browser, origin }) {
       for (const [route, label, scope] of [
         ['/', 'guides', null], ['/handbook/operating-agents/', 'handbook', 'handbook'],
         ['/guides/codex/', 'codex', 'codex'], ['/guides/claude-code/configuration/', 'claude code', 'claude-code'],
-        ['/guides/grok/', 'grok', 'grok'], ['/archive/claude-code-tools/', 'claude code', 'claude-code'],
+        ['/guides/grok/', 'grok', 'grok'],
       ]) {
         for (const width of [375, 872, 1440]) {
           await page.setViewportSize({ width, height: 900 });

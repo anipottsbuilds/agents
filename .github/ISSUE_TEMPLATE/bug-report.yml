@@ -1,12 +1,12 @@
-name: correction or compatibility bug
-description: report a factual error, broken guide path, or archive compatibility problem
+name: correction
+description: report a factual error or broken guide path
 labels: [bug]
 body:
   - type: input
     id: component
     attributes:
       label: affected page or component
-      placeholder: content/guides/codex.md or plugins/cc
+      placeholder: content/guides/codex.md
     validations:
       required: true
   - type: textarea
