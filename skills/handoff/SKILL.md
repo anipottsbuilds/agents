@@ -30,8 +30,8 @@ Include only what the receiver needs:
   anything the receiver must leave alone.
 
 Point to existing files by absolute path and host instead of copying them. Keep
-observations separate from advice. Leave out credentials and unrelated
-sensitive material.
+observations separate from advice. Leave out passwords, keys, tokens and
+unrelated sensitive material.
 
 | runtime | session transcripts live under |
 | --- | --- |
